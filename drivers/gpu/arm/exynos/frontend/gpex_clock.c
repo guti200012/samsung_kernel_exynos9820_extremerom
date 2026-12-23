@@ -116,7 +116,12 @@ static int gpex_clock_update_config_data_from_dt(void)
 			}
 		}
 	}
-
+    
+	clk_info.table[0].clock = 858000;
+	clk_info.table[0].voltage = 850000;
+	clk_info.table[1].clock = 806000;
+	clk_info.table[1].voltage = 812500;
+	
 	kfree(fv_array);
 
 	return 0;
