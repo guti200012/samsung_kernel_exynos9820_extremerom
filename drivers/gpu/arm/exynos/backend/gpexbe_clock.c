@@ -104,7 +104,7 @@ int gpexbe_clock_init(void)
 	}
 
 	pm_info.boot_clock = cal_dfs_get_boot_freq(cal_id);
-	pm_info.max_clock_limit = (int)cal_dfs_get_max_freq(cal_id);
+	pm_info.max_clock_limit = 858000;
 
 	gpex_utils_get_exynos_context()->pm_info = &pm_info;
 
